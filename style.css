@@ -1,0 +1,55 @@
+body {
+  background: #101426;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 15px;
+}
+
+h1 {
+  color: #ffe600;
+  letter-spacing: 4px;
+  margin: 10px;
+}
+
+#lives {
+  font-size: 24px;
+  margin: 10px;
+}
+
+#info {
+  color: #ffe9a0;
+  font-size: 16px;
+  margin: 10px;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  background: #050711;
+  border: 3px solid #2857bc;
+  border-radius: 10px;
+  max-width: 95%;
+  height: auto;
+}
+
+#message {
+  color: #80ffac;
+  min-height: 24px;
+  margin: 12px;
+}
+
+button {
+  background: #2857bc;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3974ed;
+}
